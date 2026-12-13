@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "GkDZ+zuH",
+  "version": "TeAjwkyI",
   "assets": [
     {
       "hash": "sha256-IGZZGIii+ETMO072ery+I5+RK9llbOFTJl0b78EaFqE=",
@@ -38,15 +38,15 @@ self.assetsManifest = {
       "url": "_framework/BCrypt-Net-Next.wasm"
     },
     {
-      "hash": "sha256-WGEGtloRXEdOaNGKUB9OuvacYeQweHBEFjD03Uaui+c=",
+      "hash": "sha256-2hDJ80FpFxT1PRgN8tW4PiElaYq92NxFq8h4Zsh4SbU=",
       "url": "_framework/BVRWeb.DataAccess.wasm"
     },
     {
-      "hash": "sha256-PXlS4IcAvhOfeNLLTOVmldXBp1NFeoZEfOQwefmeGcU=",
+      "hash": "sha256-VJ1VYdo8mxiWyFhmsLASwolbCk9U3Xpd33NTbBxAk04=",
       "url": "_framework/BVRWeb.Shared.wasm"
     },
     {
-      "hash": "sha256-wRExzbt2iCkNGVgK/tZcwVn1PzPB0OQjG/a0e1aHA1Y=",
+      "hash": "sha256-y1DBkHxIEXvKlxiG7LqYAnsz2g8wVnmPMNe4Npxcn9s=",
       "url": "_framework/BVRWeb.SiteWork.wasm"
     },
     {
@@ -1006,7 +1006,7 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.js"
     },
     {
-      "hash": "sha256-whepaMhgLdvJ4+McIOAv0qP/zPVysXdbyGgzLvfXYHM=",
+      "hash": "sha256-WfPRyS8GNCzcec8pVx3EdvLo+BcHZ5mj2pX19BmzK4M=",
       "url": "_framework/dotnet.js"
     },
     {
