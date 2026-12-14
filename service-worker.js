@@ -1,4 +1,4 @@
-/* Manifest version: 3fcuZBoc */
+/* Manifest version: UTMhO9dB */
 // 監聽安裝事件
 self.addEventListener('install', event => {
     console.log('Service Worker: Installing...');
